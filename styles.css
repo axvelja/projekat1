@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: grid;
+   grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+.box{
+    background-color: #f0f0f0;
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+.box:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-color: #333;
+}
+.box-image{
+    width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+}
